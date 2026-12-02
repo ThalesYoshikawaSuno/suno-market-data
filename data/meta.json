@@ -123,28 +123,28 @@
       "label": "App Stores",
       "frequencia": "quinzenal",
       "tabela": "TB_APPS_EMPRESAS",
-      "ultima_atualizacao": "2026-11-15T16:40:40Z",
-      "proximo_update": "2026-11-30T16:40:40Z",
+      "ultima_atualizacao": "2026-12-02T07:21:31Z",
+      "proximo_update": "2026-12-17T07:21:31Z",
       "status": "ok",
-      "ultima_atualizacao_br": "15/11/2026 13:40"
+      "ultima_atualizacao_br": "02/12/2026 04:21"
     },
     "reputacao_reclame": {
       "label": "Reclame Aqui",
       "frequencia": "quinzenal",
       "tabela": "TB_RA_EMPRESAS",
-      "ultima_atualizacao": "2026-11-15T16:40:40Z",
-      "proximo_update": "2026-11-30T16:40:40Z",
+      "ultima_atualizacao": "2026-12-02T07:21:31Z",
+      "proximo_update": "2026-12-17T07:21:31Z",
       "status": "ok",
-      "ultima_atualizacao_br": "15/11/2026 13:40"
+      "ultima_atualizacao_br": "02/12/2026 04:21"
     },
     "reputacao_glassdoor": {
       "label": "Glassdoor",
       "frequencia": "quinzenal",
       "tabela": "TB_GLASSDOOR_EMPRESAS",
-      "ultima_atualizacao": "2026-11-15T16:40:40Z",
-      "proximo_update": "2026-11-30T16:40:40Z",
+      "ultima_atualizacao": "2026-12-02T07:21:31Z",
+      "proximo_update": "2026-12-17T07:21:31Z",
       "status": "ok",
-      "ultima_atualizacao_br": "15/11/2026 13:40"
+      "ultima_atualizacao_br": "02/12/2026 04:21"
     },
     "midia_asset": {
       "label": "Mídia Paga Asset (Meta + Google Ads)",
