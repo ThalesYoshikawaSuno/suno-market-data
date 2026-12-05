@@ -22,20 +22,20 @@
       "label": "ANBIMA — PL",
       "frequencia": "mensal",
       "tabela": "TB_ANBIMA_PL_RAW",
-      "ultima_atualizacao": "2026-11-05T17:52:19Z",
-      "proximo_update": "2026-12-05T17:52:19Z",
+      "ultima_atualizacao": "2026-12-05T18:39:07Z",
+      "proximo_update": "2027-01-04T18:39:07Z",
       "status": "ok",
-      "ultima_atualizacao_br": "05/11/2026 14:52",
+      "ultima_atualizacao_br": "05/12/2026 15:39",
       "obs": "Referência: Mar/2026 · 10.441 registros"
     },
     "anbima_cap": {
       "label": "ANBIMA — Captação",
       "frequencia": "mensal",
       "tabela": "TB_ANBIMA_CAPTACAO_RAW",
-      "ultima_atualizacao": "2026-11-05T17:52:19Z",
-      "proximo_update": "2026-12-05T17:52:19Z",
+      "ultima_atualizacao": "2026-12-05T18:39:07Z",
+      "proximo_update": "2027-01-04T18:39:07Z",
       "status": "ok",
-      "ultima_atualizacao_br": "05/11/2026 14:52",
+      "ultima_atualizacao_br": "05/12/2026 15:39",
       "obs": "Referência: Mar/2026 · 11.227 registros"
     },
     "google_trends": {
@@ -294,12 +294,20 @@
     "trafego_portais_mensal": {
       "label": "Portais Financeiros (mensal)",
       "frequencia": "mensal",
-      "tabela": "TB_MS_PORTAIS_SIMILARWEB_MENSAL (portais)"
+      "tabela": "TB_MS_PORTAIS_SIMILARWEB_MENSAL (portais)",
+      "ultima_atualizacao": "2026-12-05T18:39:07Z",
+      "ultima_atualizacao_br": "05/12/2026 15:39",
+      "proximo_update": "2027-01-04T18:39:07Z",
+      "status": "ok"
     },
     "trafego_noticias_mensal": {
       "label": "Suno Portais (FII) (mensal)",
       "frequencia": "mensal",
-      "tabela": "TB_MS_PORTAIS_SIMILARWEB_MENSAL (noticias)"
+      "tabela": "TB_MS_PORTAIS_SIMILARWEB_MENSAL (noticias)",
+      "ultima_atualizacao": "2026-12-05T18:39:07Z",
+      "ultima_atualizacao_br": "05/12/2026 15:39",
+      "proximo_update": "2027-01-04T18:39:07Z",
+      "status": "ok"
     }
   }
 }
