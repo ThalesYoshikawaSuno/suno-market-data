@@ -2,18 +2,6 @@
   {
     "CODIGO": "SNAG11",
     "NOME_DO_ATIVO": "SUNO RESP LIMITADA FIAGRO FII - SNAG11",
-    "DATA": "2025-11-10",
-    "PRECO_FECHAMENTO": 9.81,
-    "VPA": null,
-    "DIVIDENDO": null,
-    "PL": null,
-    "VOLUME": 1496137.72,
-    "COTISTAS": null,
-    "FATOR_DESDOBRAMENTO": 1.0
-  },
-  {
-    "CODIGO": "SNAG11",
-    "NOME_DO_ATIVO": "SUNO RESP LIMITADA FIAGRO FII - SNAG11",
     "DATA": "2025-11-11",
     "PRECO_FECHAMENTO": 9.92,
     "VPA": null,
@@ -3240,14 +3228,14 @@
     "FATOR_DESDOBRAMENTO": 1.0
   },
   {
-    "CODIGO": "SNCI11",
-    "NOME_DO_ATIVO": "SUNO RECEBÍVEIS IMOBILIÁRIOS RESP LIMITADA FII - SNCI11",
-    "DATA": "2025-11-10",
-    "PRECO_FECHAMENTO": 81.03,
+    "CODIGO": "SNAG11",
+    "NOME_DO_ATIVO": "SUNO RESP LIMITADA FIAGRO FII - SNAG11",
+    "DATA": "2026-12-10",
+    "PRECO_FECHAMENTO": 9.43,
     "VPA": null,
     "DIVIDENDO": null,
     "PL": null,
-    "VOLUME": 673607.11,
+    "VOLUME": 1915236.66,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   },
@@ -6480,14 +6468,14 @@
     "FATOR_DESDOBRAMENTO": 1.0
   },
   {
-    "CODIGO": "SNEL11",
-    "NOME_DO_ATIVO": "SUNO ENERGIAS LIMPAS IS RESP LIMITADA FII - SNEL11",
-    "DATA": "2025-11-10",
-    "PRECO_FECHAMENTO": 8.54,
+    "CODIGO": "SNCI11",
+    "NOME_DO_ATIVO": "SUNO RECEBÍVEIS IMOBILIÁRIOS RESP LIMITADA FII - SNCI11",
+    "DATA": "2026-12-10",
+    "PRECO_FECHAMENTO": 78.5,
     "VPA": null,
     "DIVIDENDO": null,
     "PL": null,
-    "VOLUME": 1566244.02,
+    "VOLUME": 133064.47,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   },
@@ -9720,14 +9708,14 @@
     "FATOR_DESDOBRAMENTO": 1.0
   },
   {
-    "CODIGO": "SNFF11",
-    "NOME_DO_ATIVO": "SUNO FUNDO DE FUNDOS RESP FII - SNFF11",
-    "DATA": "2025-11-10",
-    "PRECO_FECHAMENTO": 71.8,
+    "CODIGO": "SNEL11",
+    "NOME_DO_ATIVO": "SUNO ENERGIAS LIMPAS IS RESP LIMITADA FII - SNEL11",
+    "DATA": "2026-12-10",
+    "PRECO_FECHAMENTO": 6.68,
     "VPA": null,
     "DIVIDENDO": null,
     "PL": null,
-    "VOLUME": 367799.09,
+    "VOLUME": 9072639.04,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   },
@@ -12656,18 +12644,6 @@
     "DIVIDENDO": null,
     "PL": null,
     "VOLUME": null,
-    "COTISTAS": null,
-    "FATOR_DESDOBRAMENTO": 1.0
-  },
-  {
-    "CODIGO": "SNFZ11",
-    "NOME_DO_ATIVO": "SUNO FAZENDAS RESP LIMITADA FIAGRO - SNFZ11",
-    "DATA": "2025-11-10",
-    "PRECO_FECHAMENTO": 9.99,
-    "VPA": null,
-    "DIVIDENDO": null,
-    "PL": null,
-    "VOLUME": 55731.8,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   },
@@ -15900,14 +15876,14 @@
     "FATOR_DESDOBRAMENTO": 1.0
   },
   {
-    "CODIGO": "SNID11",
-    "NOME_DO_ATIVO": "SUNO INFRA DEBÊNTURES FIC INFRA RENDA FIXA - SNID11",
-    "DATA": "2025-11-10",
-    "PRECO_FECHAMENTO": 10.5,
+    "CODIGO": "SNFZ11",
+    "NOME_DO_ATIVO": "SUNO FAZENDAS RESP LIMITADA FIAGRO - SNFZ11",
+    "DATA": "2026-12-10",
+    "PRECO_FECHAMENTO": 9.08,
     "VPA": null,
     "DIVIDENDO": null,
     "PL": null,
-    "VOLUME": 129306.43,
+    "VOLUME": 137180.0,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   },
@@ -19140,14 +19116,14 @@
     "FATOR_DESDOBRAMENTO": 1.0
   },
   {
-    "CODIGO": "SNME11",
-    "NOME_DO_ATIVO": "SUNO MULTIESTRATÉGIA RESP LIMITADA FII - SNME11",
-    "DATA": "2025-11-10",
+    "CODIGO": "SNID11",
+    "NOME_DO_ATIVO": "SUNO INFRA DEBÊNTURES FIC INFRA RENDA FIXA - SNID11",
+    "DATA": "2026-12-10",
     "PRECO_FECHAMENTO": 9.6,
     "VPA": null,
     "DIVIDENDO": null,
     "PL": null,
-    "VOLUME": 65241.9,
+    "VOLUME": 32862.95,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   },
@@ -22376,6 +22352,18 @@
     "DIVIDENDO": null,
     "PL": null,
     "VOLUME": 2304985.92,
+    "COTISTAS": null,
+    "FATOR_DESDOBRAMENTO": 1.0
+  },
+  {
+    "CODIGO": "SNME11",
+    "NOME_DO_ATIVO": "SUNO MULTIESTRATÉGIA RESP LIMITADA FII - SNME11",
+    "DATA": "2026-12-10",
+    "PRECO_FECHAMENTO": 8.4,
+    "VPA": null,
+    "DIVIDENDO": null,
+    "PL": null,
+    "VOLUME": 1441154.9,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   }
