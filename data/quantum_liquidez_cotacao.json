@@ -513,15 +513,6 @@
     "TIPO_FUNDO": "LIQUIDO"
   },
   {
-    "CODIGO": "924571502",
-    "CNPJ": "51764889000114",
-    "NOME_DO_ATIVO": "BIGTRADE SUNO RESP LIMITADA FIDC SÊNIOR 1",
-    "DATA": "2026-01-30",
-    "COTA": null,
-    "PL": null,
-    "TIPO_FUNDO": "LIQUIDO"
-  },
-  {
     "CODIGO": "682195",
     "CNPJ": "41673174000100",
     "NOME_DO_ATIVO": "SUNO SMALL CAPS FIF CIC AÇÕES",
@@ -531,13 +522,13 @@
     "TIPO_FUNDO": "LIQUIDO"
   },
   {
-    "CODIGO": "SNID11",
-    "CNPJ": "",
-    "NOME_DO_ATIVO": "SUNO INFRA DEBÊNTURES FIC INFRA RENDA FIXA - SNID11",
-    "DATA": "2026-12-18",
+    "CODIGO": "924571502",
+    "CNPJ": "51764889000114",
+    "NOME_DO_ATIVO": "BIGTRADE SUNO RESP LIMITADA FIDC SÊNIOR 1",
+    "DATA": "2026-01-30",
     "COTA": null,
     "PL": null,
-    "TIPO_FUNDO": "ESTRUTURADO"
+    "TIPO_FUNDO": "LIQUIDO"
   },
   {
     "CODIGO": "358327221",
@@ -556,5 +547,14 @@
     "COTA": null,
     "PL": null,
     "TIPO_FUNDO": "LIQUIDO"
+  },
+  {
+    "CODIGO": "SNID11",
+    "CNPJ": "",
+    "NOME_DO_ATIVO": "SUNO INFRA DEBÊNTURES FIC INFRA RENDA FIXA - SNID11",
+    "DATA": "2026-12-18",
+    "COTA": null,
+    "PL": null,
+    "TIPO_FUNDO": "ESTRUTURADO"
   }
 ]
