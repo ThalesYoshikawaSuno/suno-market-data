@@ -3228,6 +3228,18 @@
     "FATOR_DESDOBRAMENTO": 1.0
   },
   {
+    "CODIGO": "SNAG11",
+    "NOME_DO_ATIVO": "SUNO RESP LIMITADA FIAGRO FII - SNAG11",
+    "DATA": "2026-12-22",
+    "PRECO_FECHAMENTO": 9.22,
+    "VPA": null,
+    "DIVIDENDO": null,
+    "PL": null,
+    "VOLUME": 1258437.96,
+    "COTISTAS": null,
+    "FATOR_DESDOBRAMENTO": 1.0
+  },
+  {
     "CODIGO": "SNCI11",
     "NOME_DO_ATIVO": "SUNO RECEBÍVEIS IMOBILIÁRIOS RESP LIMITADA FII - SNCI11",
     "DATA": "2025-11-24",
@@ -6456,6 +6468,18 @@
     "FATOR_DESDOBRAMENTO": 1.0
   },
   {
+    "CODIGO": "SNCI11",
+    "NOME_DO_ATIVO": "SUNO RECEBÍVEIS IMOBILIÁRIOS RESP LIMITADA FII - SNCI11",
+    "DATA": "2026-12-22",
+    "PRECO_FECHAMENTO": 73.0,
+    "VPA": null,
+    "DIVIDENDO": null,
+    "PL": null,
+    "VOLUME": 359245.85,
+    "COTISTAS": null,
+    "FATOR_DESDOBRAMENTO": 1.0
+  },
+  {
     "CODIGO": "SNEL11",
     "NOME_DO_ATIVO": "SUNO ENERGIAS LIMPAS IS RESP LIMITADA FII - SNEL11",
     "DATA": "2025-11-24",
@@ -9680,6 +9704,18 @@
     "DIVIDENDO": null,
     "PL": null,
     "VOLUME": 160569528.41,
+    "COTISTAS": null,
+    "FATOR_DESDOBRAMENTO": 1.0
+  },
+  {
+    "CODIGO": "SNEL11",
+    "NOME_DO_ATIVO": "SUNO ENERGIAS LIMPAS IS RESP LIMITADA FII - SNEL11",
+    "DATA": "2026-12-22",
+    "PRECO_FECHAMENTO": 6.4,
+    "VPA": null,
+    "DIVIDENDO": null,
+    "PL": null,
+    "VOLUME": 8983072.07,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   },
@@ -16140,6 +16176,18 @@
     "FATOR_DESDOBRAMENTO": 1.0
   },
   {
+    "CODIGO": "SNFZ11",
+    "NOME_DO_ATIVO": "SUNO FAZENDAS RESP LIMITADA FIAGRO - SNFZ11",
+    "DATA": "2026-12-22",
+    "PRECO_FECHAMENTO": 8.99,
+    "VPA": null,
+    "DIVIDENDO": null,
+    "PL": null,
+    "VOLUME": 235110.78,
+    "COTISTAS": null,
+    "FATOR_DESDOBRAMENTO": 1.0
+  },
+  {
     "CODIGO": "SNID11",
     "NOME_DO_ATIVO": "SUNO INFRA DEBÊNTURES FIC INFRA RENDA FIXA - SNID11",
     "DATA": "2025-11-24",
@@ -19350,9 +19398,9 @@
     "PRECO_FECHAMENTO": 9.17,
     "VPA": null,
     "DIVIDENDO": null,
-    "PL": null,
+    "PL": 66159257.75,
     "VOLUME": 136702.75,
-    "COTISTAS": null,
+    "COTISTAS": 9890.0,
     "FATOR_DESDOBRAMENTO": 1.0
   },
   {
@@ -19362,8 +19410,20 @@
     "PRECO_FECHAMENTO": 9.1,
     "VPA": null,
     "DIVIDENDO": null,
-    "PL": null,
+    "PL": 66388205.49,
     "VOLUME": 142831.02,
+    "COTISTAS": 1.0,
+    "FATOR_DESDOBRAMENTO": 1.0
+  },
+  {
+    "CODIGO": "SNID11",
+    "NOME_DO_ATIVO": "SUNO INFRA DEBÊNTURES FIC INFRA RENDA FIXA - SNID11",
+    "DATA": "2026-12-22",
+    "PRECO_FECHAMENTO": 9.1,
+    "VPA": null,
+    "DIVIDENDO": null,
+    "PL": null,
+    "VOLUME": 87415.16,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   },
@@ -22592,6 +22652,18 @@
     "DIVIDENDO": null,
     "PL": null,
     "VOLUME": 1355061.78,
+    "COTISTAS": null,
+    "FATOR_DESDOBRAMENTO": 1.0
+  },
+  {
+    "CODIGO": "SNME11",
+    "NOME_DO_ATIVO": "SUNO MULTIESTRATÉGIA RESP LIMITADA FII - SNME11",
+    "DATA": "2026-12-22",
+    "PRECO_FECHAMENTO": 8.2,
+    "VPA": null,
+    "DIVIDENDO": null,
+    "PL": null,
+    "VOLUME": 1212650.01,
     "COTISTAS": null,
     "FATOR_DESDOBRAMENTO": 1.0
   }
